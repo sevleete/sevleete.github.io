@@ -1,6 +1,9 @@
-:root { --fg: #222; --muted: #666; --link: #1a4f8b; --rule: #e5e5e5; }
+:root { --fg: #222; --muted: #666; --link: #1a4f8b; --rule: #e5e5e5; --bg: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e6e6e6; --muted: #9a9a9a; --link: #8ab4f8; --rule: #333; --bg: #121212; }
+}
 * { box-sizing: border-box; }
-body { margin: 0; color: var(--fg); background: #fff;
+body { margin: 0; color: var(--fg); background: var(--bg);
   font: 16px/1.6 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; }
 main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
 a { color: var(--link); text-decoration: none; }
